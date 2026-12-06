@@ -12,7 +12,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Full Stack Software Engineer based in Cairo, Egypt. I've worked on **EgyptAir** systems, a **government platform serving ~10,000 users**, and an **e-commerce SaaS** used across MENA and the Americas. I also build AI products, including a bilingual **RAG assistant** and an **AI CV-screening tool**.
+I'm a Junior Full Stack Software Engineer based in Cairo, Egypt, who enjoys turning ideas into working products. I've built an **e-commerce SaaS platform**, a bilingual **RAG assistant**, and an **AI-powered CV-screening tool**, working across the stack from React and Next.js frontends to Node.js and .NET backends. I'm always learning and love building things that solve real problems.
 
 - 🔭 Currently a **Software Engineer at CISS**
 - 🤖 Building AI products with **Claude, pgvector, and Voyage AI**
